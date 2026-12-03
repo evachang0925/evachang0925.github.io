@@ -19,7 +19,7 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
 
-    <title>Project-StepUp</title>
+    <title>StepUp: Hygiene Hero Cup | Eva Chang</title>
 </head>
 
 <body>
@@ -51,16 +51,17 @@
 
     
     <main>
-        <img class="fit" src="assets/img/stepup/stepup.png">
+        <img class="fit" src="assets/img/stepup/stepup.png" alt="StepUp presents Hygiene Hero Cup">
         <div class="wrapper">
             <div class="left-main">
                 <div class="sidebar">
                     <ul>
-                        <li><a href="#top">Overview</a></li>
-                        <li><a href="#research">Production</a></li>
-                        <li><a href="#sketches">Skills</a></li>
-                        <!-- <li><a href="#prototype">Final</a></li> -->
-                        <li><a href="#usertesting">Workshop</a></li>
+                        <li><a href="#overview">Overview</a></li>
+                        <li><a href="#challenge">Challenge</a></li>
+                        <li><a href="#production">Production</a></li>
+                        <li><a href="#stakeholders">Stakeholders</a></li>
+                        <li><a href="#transformation">Transformation</a></li>
+                        <li><a href="#outcomes">Outcomes</a></li>
                         <li><a href="#reflection">Reflection</a></li>
                     </ul>
 
@@ -68,127 +69,167 @@
             </div>
 
             <div class="right-main">
+
                 <div class="three-columns-grid">
                     <div>
                         <h2>My Role</h2>
-                        <p>Producer + Lesson Designer
-                        </p>
-                    </div>
-                    <div>
-                        <h2>Tools</h2>
-                        <p>Google Workspace, Unity Engine</p>
+                        <p>Producer + Lesson Designer</p>
                     </div>
                     <div>
                         <h2>Team</h2>
-                        <p>CMU ETC Fall 2024 Project<br> Team StepUp</p>
+                        <p>6 people<br>1 eningeer, 2 artists, 2 designers, 1 producer</p>
+                    </div>
+                    <div>
+                        <h2>Client</h2>
+                        <p>World Shoe Fund<br>CMU ETC Fall 2024</p>
                     </div>
                     <div>
                         <h2>Timeline</h2>
-                        <p>2024/08 - 2024/12</p>
+                        <p>Aug &ndash; Dec 2024<br>(one semester)</p>
                     </div>
                 </div>
 
-                <h1  id="top">01. Overview</h1>
+                <div class="stat-row">
+                    <div class="stat-medal">
+                        <img src="assets/img/stepup/sp-gold-2025.png" alt="2025 International Serious Play Awards Gold Medal">
+                    </div>
+                    <div>
+                        <span class="stat-num">70%</span>
+                        <span class="stat-label">improvement in students' understanding of hygiene (pre/post survey)</span>
+                    </div>
+                    <div>
+                        <span class="stat-num">3 + 1</span>
+                        <span class="stat-label">mini games plus an interactive stadium hub</span>
+                    </div>
+                    <div>
+                        <span class="stat-num">16</span>
+                        <span class="stat-label">weeks from kickoff to delivery</span>
+                    </div>
+                </div>
+
+                <h1 id="overview">01. Overview</h1>
                 <h2>StepUp: Hygiene Hero Cup</h2>
                 <p>
-                    <b>Transforming Hygiene Education Through Interactive Gameplay</b> 
+                    Hygiene Hero Cup is a 3D transformational game that teaches students aged 10&ndash;14 in
+                    Ghana about handwashing and foot care through a series of sports-themed mini games.
+                    We built it in one semester for the World Shoe Fund, and it won Gold Medal Award at the
+                    2025 International Serious Play Awards.
                 </p>
                 <p>
-                    As the producer of StepUp, I led my team in developing Hygiene Hero Cup, 
-                    a 3D interactive game aimed at promoting essential hygiene practices like handwashing 
-                    and foot care among underserved communities. This project, created in partnership with 
-                    the World Shoe Fund, combined educational goals with engaging gameplay, targeting students 
-                    aged 10-14. 
+                    As producer, I owned the schedule, scope, and client relationship for a team of six,
+                    and I designed the classroom workshops that wrapped around the game. My job was
+                    to make sure we shipped something that worked in a real classroom and actually
+                    changed how students think about hygiene.
+                </p>
+
+                <h1 id="challenge">02. The Challenge</h1>
+                <h2>Changing Beliefs, Not Just Teaching Facts</h2>
+                <p>
+                    Many students already know they <i>should</i> wash their hands. The harder part is the
+                    beliefs and everyday barriers that keep them from doing it. Our goal was a game
+                    that changes attitudes, which meant we had to understand the players' context
+                    before designing anything.
+                </p>
+                <p>We also had hard constraints:</p>
+                <ul class="list">
+                    <li><b>A fixed semester:</b> about 16 weeks, with a team of six students.</li>
+                    <li><b>An immovable deadline:</b> a team trip to Ghana in mid-November, so the build had to be ready to play with students before then.</li>
+                    <li><b>An unfamiliar audience:</b> no one on the team had lived in the context we were designing for.</li>
+                </ul>
+
+                <h1 id="production">03. How I Ran Production</h1>
+                <h2>Planning Backward from the Ghana Trip</h2>
+                <p>
+                    Because the Ghana trip couldn't move, I planned the whole semester backward from it.
+                    I set up our milestones as a series of prototype builds (1.5, 2.0, 2.5), each ending
+                    in a playtest, so we always had a playable version and could change direction early.
+                </p>
+                <img class="fit" src="assets/img/stepup/gantt chart.png" alt="Gantt chart of the StepUp production timeline, October to November 2024" loading="lazy">
+                <p class="caption">The production timeline: each discipline's work leads into a prototype build and a playtest, and everything ends at the Ghana trip.</p>
+
+                <h2>A Simple, Visible Priority System</h2>
+                <p>
+                    I kept a shared task tracker where every task had a priority (P0&ndash;P3), a discipline,
+                    an owner, and a status. P0 tasks had to ship for the next build, and P2&ndash;P3 tasks were
+                    the first to go if we ran short on time. Flagging tasks as <b>Blocked</b> made problems
+                    visible in our weekly check-ins instead of at the deadline.
+                </p>
+                <img class="fit" src="assets/img/stepup/halfway.png" alt="Task tracker with priority, category, owner and status columns" loading="lazy">
+                <p class="caption">Our task tracker. Priority levels made scope decisions fast when time got tight.</p>
+
+                <h2>Key Decision: Cutting a Mini Game</h2>
+                <p>
+                    Midway through, it was clear we couldn't finish every planned mini game at the quality we
+                    wanted. Rather than ship more content that felt unfinished, we cut one mini game. We put
+                    that time into an <b>interactive stadium</b>, a hub world players walk around in to
+                    choose which mini game to play.
                 </p>
                 <p>
-                    My contributions spanned time management, communication, and workshop lesson planning, ensuring the project met its ambitious objectives.
+                    That trade gave us a more polished game, tied the mini games together under the
+                    "Hygiene Hero Cup" theme, and gave players choice and ownership over their experience,
+                    which matters for engagement in a classroom.
                 </p>
-                
-                <h1  id="research">02. Production</h1>
-                <h2>Time Management and Goal Arrangement</h2>
+
+                <h2>Key Decision: Making Room for Playtesting</h2>
                 <p>
-                    <b>Efficient Production for Maximum Impact</b>
+                    During the mid-semester crunch, I saw that we needed more user feedback than our schedule
+                    allowed. I reorganized the timeline to put more time into playtest preparation, which
+                    gave us more useful insights for adapting the game to its audience.
                 </p>
+
+                <h1 id="stakeholders">04. Working with Stakeholders</h1>
+                <h2>Catching a Wrong Direction in Week 2</h2>
                 <p>
-                    In my role as producer, I was responsible for managing the project timeline and ensuring the team stayed on track to meet key milestones. This involved: <br>
+                    I ran weekly client meetings with the World Shoe Fund, each with a set agenda: what we did,
+                    the questions we had, and the decisions we needed. In week 2, the client review showed that
+                    our research had focused on Rwanda, which didn't match the context the client cared about.
+                    Because we caught it early, we redirected our research before any design work depended on it.
+                </p>
+                <img class="fit" src="assets/img/stepup/agenda.png" alt="Agenda document for the Week 2 client meeting" loading="lazy">
+                <p class="caption">A weekly client meeting agenda. Note "Player Transformation Goals and Barriers": we defined the transformation with the client from the start.</p>
+                <p>Beyond the client, I coordinated with:</p>
+                <ul class="list">
+                    <li><b>Subject-matter experts and advisors</b> to check that our hygiene content was accurate and fit the local context.</li>
+                    <li><b>Educators and students</b>, through interviews and playtests whose findings fed directly into design.</li>
+                    <li><b>My own team</b>, through weekly check-ins and a single shared workspace for tasks, timeline, and documents.</li>
+                </ul>
+
+                <h1 id="transformation">05. Designing for Transformation</h1>
+                <h2>The Game Is Only Half of It</h2>
+                <p>
+                    A transformational game works best inside a well-designed experience. I designed the
+                    workshop lesson plans around Hygiene Hero Cup so that playing, reflecting, and discussing
+                    reinforced each other.
                 </p>
                 <ul class="list">
-                    <li><b>Defining Milestones:</b> 
-                        I broke down the project into weekly sprints, focusing on deliverables like game prototypes, lesson plans, and playtest iterations.
-                    </li>
-                    <li><b>Prioritization:</b> 
-                        I set clear priorities to balance creative development with practical constraints, ensuring high-impact features were delivered on time.
-                    </li>
+                    <li><b>Pre/post drawing survey:</b> students drew their understanding of hygiene before and after the workshop. Drawing worked across language and literacy levels, where a written test might not have.</li>
+                    <li><b>Co-design activity:</b> students brainstormed their own game scenarios. We didn't expect finished designs, but it showed us how they actually think about hygiene.</li>
+                    <li><b>Iteration:</b> lesson plans changed with each round of playtest feedback.</li>
                 </ul>
-                <p>
-                    During the mid-semester crunch, I reorganized our timeline to allocate more resources to playtest preparations after recognizing the need for additional user feedback. This adjustment resulted in more actionable insights, helping refine the game for its target audience.
-                </p>
-                <img class="fit" src="assets/img/stepup/gantt chart.png" alt="halfway"  loading="lazy">
-                <img class="fit" src="assets/img/stepup/halfway.png" alt="halfway"  loading="lazy">
+                <img class="fit" src="assets/img/stepup/lessonplan.png" alt="Workshop lesson plan" loading="lazy">
+                <p class="caption">The workshop lesson plan, structured around play and reflection.</p>
+                <img class="fit" src="assets/img/stepup/template.png" alt="Student worksheet template" loading="lazy">
+                <p class="caption">The student worksheet used for the pre/post drawing survey.</p>
 
-                <h1 id="sketches">03. Soft Skills</h2>
-                <h2>Communication and Collaboration</h2>
-                <p>
-                    <b>Facilitating Cross-Discipline and Cross-Cultural Collaboration</b>
-                </p>
-                <p>
-                    Effective communication was a cornerstone of my role, bridging gaps between team members and external stakeholders:
-                </p>
+                <h1 id="outcomes">06. Outcomes</h1>
                 <ul class="list">
-                    <li><b>Internal Team Coordination: </b> 
-                        I led regular meetings and maintained a shared workspace to keep the team aligned on goals and progress.
-                    </li>
-                    <li><b>Cross-Cultural Engagement:</b> 
-                        I worked closely with the World Shoe Fund, project advisors, and local experts to adapt the game to the cultural and logistical realities of African students.
-                    </li>
-                    <li><b>Stakeholder Interaction:</b>
-                        I facilitated interviews with educators, professionals, and students to gather diverse perspectives that informed game design.
-                    </li>
+                    <li><b>70% improvement</b> in students' understanding of hygiene behavior, measured by the pre/post drawing survey.</li>
+                    <li><b>Gold Medal Award</b> at the 2025 International Serious Play Awards.</li>
+                    <li>A complete, playable game with a stadium hub world and multiple mini games, delivered on schedule for the Ghana trip.</li>
                 </ul>
-                    
+
+                <h1 id="reflection">07. Reflection</h1>
                 <p>
-                    These efforts fostered a collaborative environment that encouraged open dialogue and creative problem-solving, ensuring the project met the needs of its target audience.
+                    StepUp confirmed why I want to make transformational games: I watched a game measurably
+                    change how students think about something that affects their health.
                 </p>
-                <img class="fit" src="assets/img/stepup/agenda.png" alt="card"  loading="lazy">
-
-                <h1 id="usertesting">04. Workshop Lesson Planning</h1>
-                <h2>Designing Engaging and Transformative Educational Experiences</h2>
                 <p>
-                    To assess and enhance the impact of Hygiene Hero Cup, I designed and facilitated workshop lesson plans:
+                    As a producer, I learned that a good plan is one you can change. Our biggest wins (the
+                    week-2 pivot, cutting a mini game for the stadium, making room for playtests) all came
+                    from changing the plan early, while it was still cheap. I also learned that for impact
+                    games, the producer's job goes beyond the build: it includes the classroom, the client,
+                    and how we prove the game works.
                 </p>
-                <ul class="list">
-                    <li><b>Measurement and Insights: </b> 
-                        I developed pre- and post-activity assessments to measure learning outcomes and transformation in students' attitudes toward hygiene.
-                    </li>
-                    <li><b>Iterative Development:</b> 
-                        Lesson plans evolved based on playtest feedback, ensuring they resonated with the target audience.
-                    </li>
-                </ul>
-                <p>
-                    One workshop included a co-design activity where students brainstormed scenarios for the game. While not expecting full design ideas, this activity provided valuable insights into their preferences and understanding of hygiene.
-                </p>
-                <img class="fit" src="assets/img/stepup/lessonplan.png" alt="lesson plan"  loading="lazy">
-                <img class="fit" src="assets/img/stepup/template.png" alt="worksheet"  loading="lazy">
-
-                <h1 id="reflection">05. Reflection</h1>
-                <p>
-                    <b>Impact and Growth Through Transformational Game Production</b>
-                <p>
-                    Through strategic production planning, effective communication, and hands-on lesson development, Hygiene Hero Cup achieved significant milestones:<br>
-                </p>
-                <ul class="list">
-                    <li> A functional game prototype successfully delivered for playtesting.</li>
-                    <li> Positive feedback from students and educators, highlighting the game's engaging and educational elements.</li>
-                    <li> Lessons learned on adapting educational games for cultural and logistical contexts.</li>
-                </ul>
-                <p>
-                    This project reinforced my passion for creating transformational games. I honed my production skills, learned the importance of flexibility in planning, and deepened my understanding of how to design impactful learning experiences.
-                </p>
-                
-
-
-
-
 
 
                 <!--===== PROJECT FOOTER NAV =====-->

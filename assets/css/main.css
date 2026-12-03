@@ -928,3 +928,64 @@ p.short-about {
         grid-template-columns: 1fr;
     }
 }
+
+/* ===== Case study additions (StepUp) ===== */
+.award-badge {
+    display: inline-block;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 16px;
+    color: #4B445A;
+    background: #FDE49C;
+    border-radius: 999px;
+    padding: 8px 18px;
+    margin-bottom: 28px;
+}
+.stat-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: start;
+    margin-top: 32px;
+    padding-top: 32px;
+    border-top: 1px solid #E6E2DD;
+}
+.stat-row > div {
+    padding-right: 24px;
+}
+.stat-medal {
+    align-self: center;
+    justify-self: center;
+}
+.stat-medal img {
+    width: 100%;
+    max-width: 190px;
+    height: auto;
+    display: block;
+}
+.stat-num {
+    display: block;
+    font-family: var(--other-font);
+    font-size: 36px;
+    font-weight: 600;
+    color: #DF711B;
+    line-height: 1.1;
+    margin-bottom: 6px;
+}
+.stat-label {
+    display: block;
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 30px;
+    color: #4B445A;
+}
+p.caption {
+    font-size: 14px;
+    font-style: italic;
+    color: #929292;
+    margin-top: 6px;
+    margin-bottom: 36px;
+}
+@media screen and (max-width: 768px) {
+    .stat-row { grid-template-columns: 1fr 1fr; row-gap: 28px; }
+    .stat-medal img { width: 150px; }
+}
