@@ -447,6 +447,10 @@ img {
   background-color: var(--orange-color);
 }
 
+.home_data .button {
+  line-height: 1.5;
+}
+
 /* Centered call-to-action block */
 .cta-container {
   text-align: center;
@@ -791,4 +795,22 @@ img {
     margin-left: auto;
     margin-right: auto;
   }
+}
+/* Inline links in the About paragraph (matches a.link on project pages) */
+.about_description a.link {
+  font-family: 'Noto Sans', sans-serif;
+  font-weight: 600;
+  font-size: inherit;
+  color: #DB6F5A;
+  text-decoration: none;
+  padding: 0 2px 1px;
+  background-image: linear-gradient(#CEDDDC, #CEDDDC);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 0;
+  transition: background-size 400ms ease;
+}
+
+.about_description a.link:hover {
+  background-size: 100% 100%;
 }
